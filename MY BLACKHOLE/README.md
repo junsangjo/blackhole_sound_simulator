@@ -51,7 +51,7 @@ Reference- wikipidia
     ![슈바르츠 실트 반지름](image/Schwarzschild radius.png)
     ![가시화](image/Black_hole_details.svg)
     현재 슈바르츠실트 반지름은 시물레이터의 시작지점에서 중점까지의 반지름을 나타내며,
-    시작에너지(E), 시간지연(rate), 낙하가속도(step)의 계산에 사용됩니다.
+    시작에너지(E), 시간지연(rate), 낙하가속도(step)의 계산에 사용된다.
 
 * 시간 지연률
 

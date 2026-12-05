@@ -37,13 +37,13 @@
 
 ### Constants
 
-| 한국어 | 기호 | 코드 | 단위 |
-|---|---|---|---|
-| 만유인력 상수 | G | `fixed::G` | m³/(kg·s²) |
-| 빛의 속도 | c | `fixed::c` | m/s |
-| 태양 질량 | M☉ | `fixed::M_SUN` | kg |
-| 블랙홀 질량 | M | `set_mass` | kg (입력은 태양질량의 배수, 7.8) |
-| 킬로미터 변환 | - | `fixed::Km` | m → km |
+| 코드 | 뜻 |
+|---|---|
+| `fixed::G` | 만유인력 상수 (m³/(kg·s²)) |
+| `fixed::c` | 빛의 속도 (m/s) |
+| `fixed::M_SUN` | 태양 질량 (kg) |
+| `set_mass` | 블랙홀 질량 (입력은 태양질량의 배수, 7.8) |
+| `fixed::Km` | 킬로미터 변환 (m → km) |
 
 ### Falling Spacecraft
 
